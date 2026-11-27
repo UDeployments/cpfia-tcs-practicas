@@ -10,6 +10,7 @@ El repositorio reúne los ejercicios de análisis de datos, Python e inteligenci
 |--------|--------|----------|-------------|
 | 02 | 17 | [Calculadora en Python](Modulo02/S17_Calculadora_Python/) | Primeros pasos con Python: tipos, operadores, listas, diccionarios, ciclos, funciones y manejo de errores en una calculadora interactiva hecha con Python puro |
 | 02 | 18 | [Calidad del aire en México con Excel](Modulo02/S18_Calidad_Aire_Excel/) | Base de calidad del aire de la OMS: limpieza en notebook, tabla dinámica y dashboard nativos en Excel, reporte PDF con capturas |
+| 02 | 20 | [EDA de ventas de ropa en línea](Modulo02/S20_EDA_Ventas_Ropa/) | EDA de 50,000 productos de ropa de Kaggle con pandas y Matplotlib: precio final, agrupaciones por categoría y temporada, clasificación de inventario, gráfica y exportación a CSV |
 
 ## Estructura de cada práctica
 
